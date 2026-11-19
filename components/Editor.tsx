@@ -503,7 +503,7 @@ export default function Editor({
         hasDoc={hasContent}
         exporting={exporting}
       />
-      <div className="relative flex min-h-0 flex-1 flex-col sm:flex-row">
+      <div className="ed-row relative flex min-h-0 flex-1 flex-col sm:flex-row">
         <Toolbar tool={tool} onTool={onTool} disabled={showDrop} />
         {showDrop ? (
           <DropZone onFile={loadBase} />

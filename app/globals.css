@@ -199,3 +199,11 @@ input[type="range"]::-moz-range-thumb {
     animation: none !important;
   }
 }
+
+/* foldable iPhone open screen, portrait: stack the editor (photo, panel,
+   tools) so the photo gets the full width instead of a narrow middle strip */
+@media (orientation: portrait) {
+  html[data-device="duo"] .ed-row { flex-direction: column; }
+  html[data-device="duo"] .ed-tools { order: 3; flex-direction: row; justify-content: space-around; border-right: 0; border-top: 1px solid var(--hairline); }
+  html[data-device="duo"] .ed-panel { order: 2; width: 100%; max-height: 38dvh; border-left: 0; border-top: 1px solid var(--hairline); }
+}

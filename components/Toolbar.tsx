@@ -22,7 +22,7 @@ export default function Toolbar({
 }) {
   return (
     <nav
-      className="order-3 flex flex-row justify-around gap-1 border-t border-[var(--hairline)] bg-[var(--panel)] px-2 py-1.5 sm:order-1 sm:flex-col sm:justify-start sm:border-r sm:border-t-0 sm:px-2 sm:py-3"
+      className="ed-tools order-3 flex flex-row justify-around gap-1 border-t border-[var(--hairline)] bg-[var(--panel)] px-2 py-1.5 sm:order-1 sm:flex-col sm:justify-start sm:border-r sm:border-t-0 sm:px-2 sm:py-3"
       style={{ paddingBottom: "max(0.375rem, env(safe-area-inset-bottom))" }}
     >
       {TOOLS.map(({ id, label, Icon, key }) => {

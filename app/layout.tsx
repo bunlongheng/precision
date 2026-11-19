@@ -84,10 +84,11 @@ export default function RootLayout({
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning>
       <head>
-        {/* Set the theme before paint so there is no flash. */}
+        {/* Set the theme before paint so there is no flash, and flag the open
+            screen of a foldable iPhone (re-checked on resize for fold/unfold). */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem('precision-theme');if(t){document.documentElement.setAttribute('data-theme',t)}}catch(e){}`,
+            __html: `try{var t=localStorage.getItem('precision-theme');if(t){document.documentElement.setAttribute('data-theme',t)}}catch(e){}(function(){function f(){var d=document.documentElement,m=Math.min(screen.width,screen.height);if(navigator.maxTouchPoints>1&&m>=600&&m<768)d.dataset.device='duo';else delete d.dataset.device}f();addEventListener('resize',f)})()`,
           }}
         />
       </head>
